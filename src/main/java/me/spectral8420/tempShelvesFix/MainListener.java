@@ -66,6 +66,9 @@ public class MainListener implements Listener {
     }
 
     private boolean isShelf(Material material) {
+        //I really should have fixed this earlier, sorry!
+        //Note to self: Test this when NOT OP, thank you!
+
         return material.name().contains("SHELF");
     }
 }
